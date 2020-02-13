@@ -39,7 +39,7 @@ sb.WriteString("{{.Prefix}}{{.Name}}="+{{ if .IsPointer }}*{{ end }}st.{{.Prefix
 {{ end }}
 ```
 
-will produce a file named `easy_gen.go` which will look like this:
+Running `go generate` in that folder will produce a file named `easy_gen.go` which will look like this:
 
 ```go
 // Generated on Thu Feb 13 15:00:07 by Stroo [https://github.com/badu/stroo]
